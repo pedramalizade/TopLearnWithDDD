@@ -61,7 +61,6 @@ The architecture is designed to encourage:
 - Lesson management system
 ---
 ## ⚙️ Tech Stack
-
 ### Backend
 - ASP.NET Core
 - Entity Framework Core (EF Core)
