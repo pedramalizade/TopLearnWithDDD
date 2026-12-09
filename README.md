@@ -22,7 +22,6 @@ This project is built using enterprise-level architectural concepts:
 - **Dependency Injection**
 - **Caching Strategies**
 - **Validation Pipeline using FluentValidation**
-
 The architecture is designed to encourage:
 - Separation of concerns
 - High maintainability
