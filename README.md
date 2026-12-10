@@ -10,7 +10,6 @@ The project focuses heavily on **software architecture**, **domain modeling**, a
 ---
 ## 🏛️ Architecture & Design Principles
 This project is built using enterprise-level architectural concepts:
-
 - **Domain-Driven Design (DDD)**
 - **CQRS (Command Query Responsibility Segregation)**
 - **Clean Architecture**
